@@ -60,27 +60,6 @@ A Geek Uninstaller alternative for Windows: remove several programs at once, for
 
 Petal opens without administrator rights. Windows asks for permission when an uninstaller or a cleanup needs it, or you can click **Restart as admin** in the banner at the top.
 
-### Updating
-
-Download the newest file from the [latest release](https://github.com/phsrp/petal-uninstaller/releases/latest). Run the new Setup over the old version, or replace the old Portable file with the new one. Your settings are kept.
-
-## What the version numbers mean
-
-Every version is three numbers separated by dots, for example **1.1.0**:
-
-```
-  1   .   1   .   0
-  │       │       └── minor update: fixes and small improvements
-  │       └────────── major update: a big batch of new features (counts from 0 to 9)
-  └────────────────── goes up by one when the major number would pass 9
-```
-
-- **Minor update (the last number)** goes up for small changes: bug fixes, polish, small additions. `1.1.0` → `1.1.1`.
-- **Major update (the middle number)** goes up for a big update with new features, and the minor number starts again from 0. `1.1.1` → `1.2.0`. It counts from 0 up to 9.
-- **The first number** only changes when the major number runs out: after `1.9.x` the next big update is `2.0.0`.
-
-So a bigger number on the left always means a newer version: `1.1.1` is newer than `1.1.0`, and `1.2.0` is newer than `1.1.9`.
-
 ## Keyboard shortcuts
 
 | Key | What it does |
